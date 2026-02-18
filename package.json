@@ -1,0 +1,10 @@
+{
+  "name": "basic-web-crawler",
+  "version": "1.0.0",
+  "description": "Simple BFS web crawler CLI that lists deduplicated internal links up to a chosen depth.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "crawl": "node cli.js"
+  }
+}
